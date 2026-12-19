@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Ar Condicionado | Climatização em Goiânia e Região</title>
+<meta name="claude:search" content="Site institucional de uma empresa de ar-condicionado e climatização em Goiânia. Mostra serviços de instalação, manutenção, higienização, assistência técnica, laudos e vendas, marcas atendidas, área de atendimento, horários e perguntas frequentes. Visual em azul-marinho, azul-claro e dourado, com botões e formulário que abrem o WhatsApp. Landing page de prestador de serviços.">
+<meta name="description" content="Gold Ar Condicionado: instalação, manutenção, higienização, assistência técnica, laudos técnicos e venda de ar-condicionado em Goiânia e Região Metropolitana. Mais de 15 anos de experiência. (62) 98534-6551.">
+<meta property="og:title" content="Gold Ar Condicionado | Especialista em Climatização">
+<meta property="og:description" content="Instalação, manutenção e higienização de ar-condicionado em Goiânia e Região Metropolitana. Orçamento pelo WhatsApp.">
+<meta property="og:image" content="assets/arte-gold.jpg">
+<meta name="theme-color" content="#123170">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23123170'/%3E%3Cpath d='M58 10 34 56h16l-8 34 26-46H52l10-34z' fill='%23FFC72C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#123170; --navy-2:#0B1F4D; --blue:#1E5BB8; --sky:#3FA9E6; --ice:#EAF6FE; --ice-2:#D6EEFC;
+  --gold:#FFC72C; --gold-2:#F2A900; --ink:#13203B; --muted:#55637D; --white:#fff; --wa:#25D366;
+  --radius:18px;color-scheme:light; --shadow:0 12px 32px rgba(18,49,112,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Montserrat',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,92%);margin:0 auto}
+.section{padding:88px 0}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.title{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.2;font-weight:800;color:var(--navy);margin-bottom:14px;text-wrap:balance}
+.lead{color:var(--muted);font-size:1.05rem;max-width:640px}
+.center{text-align:center}.center .lead{margin:0 auto}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:1rem;transition:transform .15s,box-shadow .15s,background .15s;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 20px rgba(37,211,102,.35)}
+.btn-wa:hover{background:#1EBE5A}
+.btn-gold{background:var(--gold);color:var(--navy-2);box-shadow:0 8px 20px rgba(242,169,0,.35)}
+.btn-gold:hover{background:var(--gold-2)}
+.btn-ghost{border-color:var(--navy);color:var(--navy);background:#fff}
+.btn-ghost-light{border-color:rgba(255,255,255,.6);color:#fff}
+
+/* topbar */
+.topbar{background:var(--navy-2);color:#cfe0ff;font-size:.82rem}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;padding:8px 0;flex-wrap:wrap}
+.topbar b{color:var(--gold)}
+.topbar span{display:inline-flex;align-items:center;gap:6px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(18,49,112,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:52px;height:52px}
+.brand-text{line-height:1}
+.brand-text .g{font-family:'Lobster',cursive;font-size:2rem;color:var(--navy)}
+.brand-text .a{display:block;font-weight:800;font-style:italic;font-size:.72rem;color:var(--navy);letter-spacing:.02em;margin-top:2px}
+.menu{display:flex;gap:28px;font-weight:600;font-size:.95rem;color:var(--navy)}
+.menu a{position:relative;padding:4px 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:-2px;height:3px;width:0;background:var(--gold);border-radius:3px;transition:width .2s}
+.menu a:hover::after{width:100%}
+.nav .btn{padding:10px 18px;font-size:.92rem}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--navy)}
+.burger svg{width:28px;height:28px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 85% 10%,#fff 0%,transparent 60%),linear-gradient(160deg,var(--ice) 0%,var(--ice-2) 55%,#BFE3FA 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:90px;background:var(--navy);clip-path:polygon(0 70%,30% 30%,65% 60%,100% 10%,100% 100%,0 100%)}
+.flakes{position:absolute;inset:0;pointer-events:none;opacity:.5}
+.hero .container{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:72px 0 130px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy);font-weight:700;font-size:.82rem;padding:8px 14px;border-radius:999px;box-shadow:var(--shadow);margin-bottom:20px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 4px rgba(37,211,102,.2)}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.5rem);line-height:1.1;font-weight:800;color:var(--navy-2);margin-bottom:18px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--blue);background:linear-gradient(transparent 62%,rgba(255,199,44,.55) 62%)}
+.hero p.lead{color:#3B4B69;font-size:1.12rem;margin-bottom:28px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+.badges{display:grid;grid-template-columns:repeat(3,auto);gap:22px;justify-content:start}
+.badge{display:flex;align-items:center;gap:10px}
+.badge .num{font-size:1.9rem;font-weight:800;color:var(--navy);line-height:1}
+.badge small{display:block;color:var(--muted);font-size:.8rem;line-height:1.3;font-weight:600}
+.badge-sep{width:1px;background:rgba(18,49,112,.15)}
+.hero-art{position:relative;display:grid;place-items:center}
+.hero-card{position:relative;background:#fff;border-radius:28px;padding:34px 30px 34px;box-shadow:0 30px 60px rgba(18,49,112,.18);text-align:center;width:min(380px,100%)}
+.hero-card svg.emblem{width:190px;height:190px;margin:0 auto 4px;filter:drop-shadow(0 10px 18px rgba(18,49,112,.18))}
+.hero-card .g{font-family:'Lobster',cursive;font-size:4.2rem;line-height:.9;color:var(--navy)}
+.hero-card .a{font-weight:800;font-style:italic;color:var(--navy);font-size:1.15rem;margin-bottom:16px}
+.hero-card ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;text-align:left;border-top:1px dashed #cfe0f5;padding-top:14px}
+.hero-card li{display:flex;gap:6px;align-items:center;font-weight:700;color:var(--navy);font-size:.88rem}
+.hero-card li svg{width:16px;height:16px;color:var(--sky);flex:none}
+.float-chip{position:absolute;background:var(--navy);color:#fff;border-radius:14px;padding:10px 14px;font-size:.8rem;font-weight:700;box-shadow:var(--shadow);display:flex;gap:8px;align-items:center}
+.float-chip b{color:var(--gold)}
+.chip-1{top:-14px;right:-6px}
+.chip-2{bottom:-18px;left:-26px;background:var(--gold);color:var(--navy-2)}
+
+/* strip */
+.strip{background:var(--navy);color:#fff}
+.strip .container{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:30px 0 46px}
+.strip-item{display:flex;gap:14px;align-items:flex-start}
+.strip-item .ic{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:none;color:var(--gold)}
+.strip-item .ic svg{width:24px;height:24px}
+.strip-item h3{font-size:.98rem;font-weight:700;margin-bottom:2px}
+.strip-item p{font-size:.84rem;color:#b9cbef;line-height:1.45}
+
+/* services */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:46px}
+.card{background:#fff;border:1px solid #E3EEF9;border-radius:var(--radius);padding:30px 26px;transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+.card::before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:linear-gradient(90deg,var(--sky),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.card:hover::before{transform:scaleX(1)}
+.card .ic{width:58px;height:58px;border-radius:16px;background:var(--ice);color:var(--blue);display:grid;place-items:center;margin-bottom:18px}
+.card .ic svg{width:30px;height:30px}
+.card h3{font-size:1.18rem;color:var(--navy);margin-bottom:8px;font-weight:800}
+.card p{color:var(--muted);font-size:.95rem}
+.card a.more{display:inline-flex;gap:6px;align-items:center;margin-top:14px;font-weight:700;font-size:.9rem;color:var(--blue)}
+
+/* audience */
+.audience{background:var(--ice)}
+.aud-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:44px}
+.aud{border-radius:24px;padding:38px 34px;position:relative;overflow:hidden}
+.aud.res{background:#fff;box-shadow:var(--shadow)}
+.aud.emp{background:linear-gradient(150deg,var(--navy) 0%,var(--blue) 100%);color:#fff}
+.aud h3{font-size:1.5rem;font-weight:800;margin-bottom:8px}
+.aud.res h3{color:var(--navy)}
+.aud p{margin-bottom:18px}
+.aud.res p{color:var(--muted)}.aud.emp p{color:#d4e2ff}
+.aud ul{list-style:none;display:grid;gap:10px}
+.aud li{display:flex;gap:10px;align-items:flex-start;font-weight:600}
+.aud li svg{width:20px;height:20px;flex:none;margin-top:2px}
+.aud.res li svg{color:var(--sky)}.aud.emp li svg{color:var(--gold)}
+.aud .big-ic{position:absolute;right:-20px;bottom:-20px;width:170px;height:170px;opacity:.08}
+
+/* brands */
+.brands{padding:64px 0}
+.brand-row{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:30px auto 0;max-width:900px}
+.brand-pill{padding:14px 10px;border-radius:12px;background:#F5F9FD;border:1px solid #E3EEF9;font-weight:800;color:var(--navy);letter-spacing:.04em;font-size:1rem}
+.brands .note{margin-top:18px;color:var(--muted);font-size:.9rem}
+
+/* about */
+.about .container{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about-img{position:relative}
+.about-img .frame{border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(18,49,112,.18);background:#fff}
+.about-img .exp{position:absolute;right:-18px;bottom:-22px;background:var(--gold);color:var(--navy-2);border-radius:20px;padding:18px 22px;box-shadow:var(--shadow);text-align:center}
+.about-img .exp b{display:block;font-size:2.4rem;line-height:1;font-weight:800}
+.about-img .exp span{font-size:.8rem;font-weight:700}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 30px}
+.checks li{display:flex;gap:10px;font-weight:600;color:var(--navy)}
+.checks svg{width:22px;height:22px;flex:none;color:var(--wa)}
+.sign{display:flex;align-items:center;gap:14px;padding:16px 18px;background:var(--ice);border-radius:16px;max-width:420px}
+.sign .av{width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:800;font-size:1.1rem;flex:none}
+.sign b{display:block;color:var(--navy)}
+.sign small{color:var(--muted);font-weight:600}
+
+/* steps */
+.steps{background:linear-gradient(180deg,#fff 0%,var(--ice) 100%)}
+.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:46px;counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);padding:30px 26px;box-shadow:0 6px 20px rgba(18,49,112,.06);position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;left:26px;width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--navy-2);font-weight:800;display:grid;place-items:center;box-shadow:0 6px 14px rgba(242,169,0,.4)}
+.step h3{color:var(--navy);margin:12px 0 6px;font-size:1.12rem}
+.step p{color:var(--muted);font-size:.95rem}
+
+/* area */
+.area{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.area .container{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.area .title{color:#fff}.area .eyebrow{color:var(--gold)}.area .lead{color:#c5d5f5}
+.cities{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.cities span{padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);font-weight:600;font-size:.9rem}
+.cities span.main{background:var(--gold);color:var(--navy-2);border-color:var(--gold)}
+.hours{background:#fff;color:var(--ink);border-radius:24px;padding:32px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.hours h3{color:var(--navy);font-size:1.3rem;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.hours h3 svg{width:26px;height:26px;color:var(--sky)}
+.hrow{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed #dbe6f3;font-weight:600}
+.hrow:last-of-type{border-bottom:0}
+.hrow span:last-child{color:var(--navy);font-weight:800}
+.hrow.urg span:last-child{color:#D9480F}
+.hours .btn{width:100%;justify-content:center;margin-top:18px}
+
+/* faq */
+.faq-list{max-width:820px;margin:40px auto 0;display:grid;gap:12px}
+details{background:#fff;border:1px solid #E3EEF9;border-radius:14px;padding:4px 22px;transition:box-shadow .2s}
+details[open]{box-shadow:var(--shadow);border-color:transparent}
+summary{cursor:pointer;list-style:none;font-weight:700;color:var(--navy);padding:16px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--blue);transition:transform .2s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);padding-bottom:18px}
+
+/* contact */
+.contact{background:var(--ice)}
+.contact .container{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.c-list{display:grid;gap:14px;margin-top:26px}
+.c-item{display:flex;gap:14px;align-items:center;background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 4px 14px rgba(18,49,112,.06);transition:transform .15s}
+.c-item:hover{transform:translateX(4px)}
+.c-item .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;flex:none;color:#fff}
+.c-item .ic svg{width:24px;height:24px}
+.c-item small{display:block;color:var(--muted);font-weight:600;font-size:.78rem}
+.c-item b{color:var(--navy);font-size:1.05rem}
+form{background:#fff;border-radius:24px;padding:34px;box-shadow:var(--shadow)}
+form h3{color:var(--navy);font-size:1.35rem;margin-bottom:4px}
+form > p{color:var(--muted);font-size:.92rem;margin-bottom:20px}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f-grid .full{grid-column:1/-1}
+label{display:block;font-size:.82rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+input,select,textarea{width:100%;font-family:inherit;font-size:.98rem;padding:13px 14px;border:1.5px solid #D5E3F3;border-radius:12px;background:#FAFCFF;color:var(--ink);transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--sky);box-shadow:0 0 0 4px rgba(63,169,230,.15);background:#fff}
+textarea{resize:vertical;min-height:96px}
+form .btn{width:100%;justify-content:center;margin-top:18px;font-size:1.05rem}
+form .hint{text-align:center;color:var(--muted);font-size:.8rem;margin-top:10px}
+
+/* footer */
+footer{background:var(--navy-2);color:#b9cbef;padding:56px 0 24px;font-size:.92rem}
+.f-cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:30px;margin-bottom:36px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:var(--gold)}
+footer .brand-text .g,footer .brand-text .a{color:#fff}
+footer .about-f{margin-top:14px;max-width:300px}
+.f-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.82rem}
+
+/* floating wa */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 26px rgba(37,211,102,.45);animation:pulse 2.4s infinite}
+.wa-float svg{width:34px;height:34px;color:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.wa-float{animation:none}html{scroll-behavior:auto}}
+
+/* responsive */
+@media (max-width:980px){
+  .menu{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 4%;box-shadow:0 12px 24px rgba(18,49,112,.12)}
+  .menu.open{display:flex}
+  .menu a{padding:14px 0;border-bottom:1px solid #eef3fa}
+  .burger{display:block}
+  .nav .btn-wa{display:none}
+  .hero .container,.about .container,.area .container,.contact .container{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .hero-card{padding:24px 22px 20px}
+  .hero-card svg.emblem{width:130px;height:130px}
+  .hero-card .g{font-size:3.2rem}
+  .chip-2{left:-6px}
+  .strip .container{grid-template-columns:1fr 1fr}
+  .grid-3,.step-grid{grid-template-columns:1fr 1fr}
+  .f-cols{grid-template-columns:1fr 1fr}
+  .about-img{max-width:520px}
+}
+@media (max-width:640px){
+  .section{padding:64px 0}
+  .topbar .container{justify-content:center;text-align:center}
+  .topbar .tb-ig{display:none}
+  .hero .container{padding:36px 0 110px}
+  .hero-card ul{display:none}
+  .float-chip{display:none}
+  .badges{grid-template-columns:1fr 1fr 1fr;gap:12px}
+  .badge{flex-direction:column;align-items:flex-start;gap:4px}
+  .badge .num{font-size:1.5rem}
+  .badge-sep{display:none}
+  .hero-ctas{flex-direction:column}
+  .hero-ctas .btn{justify-content:center}
+  .hero-art{display:none}
+  .brand-row{grid-template-columns:repeat(2,1fr)}
+  .strip .container,.grid-3,.step-grid,.aud-grid,.checks,.f-grid,.f-cols{grid-template-columns:1fr}
+  .about-img .exp{right:10px;bottom:-18px;padding:12px 16px}
+  .about-img .exp b{font-size:1.8rem}
+  form{padding:24px 20px}
+  .aud{padding:30px 24px}
+}
+</style>
+</head>
+<body>
+
+<!-- ícones reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.23 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.08 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.7 2.7L16.5 9"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.6"/></g></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9.5 4 2.5 2 2.5-2M9.5 20l2.5-2 2.5 2M4 10.2l3-.7-.6-3M20 13.8l-3 .7.6 3M4 13.8l3 .7-.6 3M20 10.2l-3-.7.6-3"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+
+    <!-- emblema: sol + floco + raio -->
+    <symbol id="emblem" viewBox="0 0 120 120">
+      <defs>
+        <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="55%" stop-color="#1E5BB8" stop-opacity=".22"/><stop offset="100%" stop-color="#1E5BB8" stop-opacity="0"/></radialGradient>
+        <clipPath id="rightHalf"><rect x="60" y="0" width="60" height="120"/></clipPath>
+      </defs>
+      <circle cx="60" cy="60" r="58" fill="url(#halo)"/>
+      <g fill="#FFC72C">
+        <g transform="rotate(-150 60 60)"><path d="M60 8 66 24H54Z"/></g>
+        <g transform="rotate(-120 60 60)"><path d="M60 8 66 24H54Z"/></g>
+        <g transform="rotate(-90 60 60)"><path d="M60 8 66 24H54Z"/></g>
+        <g transform="rotate(-60 60 60)"><path d="M60 8 66 24H54Z"/></g>
+        <g transform="rotate(-30 60 60)"><path d="M60 8 66 24H54Z"/></g>
+        <g transform="rotate(-180 60 60)"><path d="M60 8 66 24H54Z"/></g>
+        <path d="M60 28a32 32 0 0 0 0 64Z" stroke="#123170" stroke-width="2"/>
+      </g>
+      <g clip-path="url(#rightHalf)" stroke="#2E8FD6" stroke-width="5" stroke-linecap="round" fill="none">
+        <g id="arm"><path d="M60 60h44"/><path d="M78 60l8-9M78 60l8 9M92 60l6-7M92 60l6 7"/></g>
+        <use href="#arm" transform="rotate(-60 60 60)"/>
+        <use href="#arm" transform="rotate(60 60 60)"/>
+        <use href="#arm" transform="rotate(-90 60 60)"/>
+        <use href="#arm" transform="rotate(90 60 60)"/>
+        <use href="#arm" transform="rotate(-30 60 60)"/>
+        <use href="#arm" transform="rotate(30 60 60)"/>
+      </g>
+      <path d="M71 14 44 66h15L47 108l33-54H64l14-40Z" fill="#fff" stroke="#123170" stroke-width="3" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="topbar">
+  <div class="container">
+    <span><svg width="14" height="14"><use href="#i-clock"/></svg> Seg a Sex, 8h às 18h · <b>Urgências em fins de semana e feriados</b></span>
+    <span class="tb-ig"><svg width="14" height="14"><use href="#i-pin"/></svg> Goiânia e Região Metropolitana</span>
+  </div>
+</div>
+
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="brand" aria-label="Gold Ar Condicionado - início">
+      <svg><use href="#emblem"/></svg>
+      <span class="brand-text"><span class="g">Gold</span><span class="a">Ar Condicionado</span></span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#area">Atendimento</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-wa wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de um orçamento."><svg><use href="#i-wa"/></svg>(62) 98534-6551</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <svg class="flakes" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g style="color:#fff">
+      <use href="#i-snow" x="40" y="40" width="120" height="120"/>
+      <use href="#i-snow" x="520" y="20" width="70" height="70"/>
+      <use href="#i-snow" x="1060" y="380" width="150" height="150"/>
+      <use href="#i-snow" x="660" y="420" width="90" height="90"/>
+      <use href="#i-snow" x="260" y="360" width="60" height="60"/>
+      <use href="#i-snow" x="900" y="40" width="60" height="60"/>
+    </g>
+  </svg>
+  <div class="container">
+    <div class="reveal">
+      <span class="tag"><i></i> Atendendo em Goiânia e Região Metropolitana</span>
+      <h1>Especialista em <em>climatização</em> para sua casa e sua empresa</h1>
+      <p class="lead">Instalação, manutenção, higienização e assistência técnica de ar-condicionado com técnico certificado em refrigeração e mais de 15 anos de experiência.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de um orçamento."><svg><use href="#i-wa"/></svg>Orçamento no WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+5562985346551"><svg><use href="#i-phone"/></svg>Ligar agora</a>
+      </div>
+      <div class="badges">
+        <div class="badge"><span class="num">+15</span><small>anos de<br>experiência</small></div>
+        <div class="badge"><span class="num">+10</span><small>marcas<br>atendidas</small></div>
+        <div class="badge"><span class="num">7</span><small>dias por semana<br>para urgências</small></div>
+      </div>
+    </div>
+    <div class="hero-art reveal">
+      <div class="hero-card">
+        <span class="float-chip chip-1"><svg width="16" height="16"><use href="#i-check"/></svg> <b>+15 anos</b> no ramo</span>
+        <svg class="emblem"><use href="#emblem"/></svg>
+        <div class="g">Gold</div>
+        <div class="a">Ar Condicionado</div>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Instalação</li>
+          <li><svg><use href="#i-check"/></svg>Manutenção</li>
+          <li><svg><use href="#i-check"/></svg>Higienização</li>
+          <li><svg><use href="#i-check"/></svg>Assist. Técnica</li>
+          <li><svg><use href="#i-check"/></svg>Laudos Técnicos</li>
+          <li><svg><use href="#i-check"/></svg>Vendas</li>
+        </ul>
+        <span class="float-chip chip-2">⚡ Urgência fim de semana</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<section class="strip" aria-label="Diferenciais">
+  <div class="container">
+    <div class="strip-item"><div class="ic"><svg><use href="#i-check"/></svg></div><div><h3>Técnico certificado</h3><p>Certificação em refrigeração e serviço feito dentro das normas.</p></div></div>
+    <div class="strip-item"><div class="ic"><svg><use href="#i-clock"/></svg></div><div><h3>Urgências 7 dias</h3><p>Atendimento emergencial em fins de semana e feriados.</p></div></div>
+    <div class="strip-item"><div class="ic"><svg><use href="#i-snow"/></svg></div><div><h3>Todas as marcas</h3><p>Split, janela, piso-teto, cassete e muito mais.</p></div></div>
+    <div class="strip-item"><div class="ic"><svg><use href="#i-pin"/></svg></div><div><h3>Vamos até você</h3><p>Goiânia, Aparecida, Senador Canedo, Trindade e região.</p></div></div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="section" id="servicos">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Nossos serviços</span>
+      <h2 class="title">Tudo o que seu ar-condicionado precisa</h2>
+      <p class="lead">Da escolha do aparelho à manutenção, cuidamos de todo o ciclo para você ter ar limpo, conforto e economia de energia.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="9" rx="2"/><path d="M5 10h14M7 17v3M12 16v4M17 17v3"/></g></svg></div>
+        <h3>Instalação</h3>
+        <p>Instalação completa de split, janela, piso-teto e cassete, com tubulação, dreno e elétrica dimensionados para o seu ambiente.</p>
+        <a class="more wa-link" href="#" data-msg="Olá! Gostaria de um orçamento para INSTALAÇÃO de ar-condicionado.">Pedir orçamento <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8 6.2 21l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6Z"/></svg></div>
+        <h3>Manutenção</h3>
+        <p>Manutenção preventiva e corretiva: verificação de gás, componentes elétricos e desempenho para evitar quebras e reduzir a conta de luz.</p>
+        <a class="more wa-link" href="#" data-msg="Olá! Gostaria de um orçamento para MANUTENÇÃO de ar-condicionado.">Pedir orçamento <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></g></svg></div>
+        <h3>Higienização</h3>
+        <p>Limpeza profunda de filtros, serpentina e bandeja, eliminando fungos, bactérias e mau cheiro. Mais saúde para quem respira esse ar.</p>
+        <a class="more wa-link" href="#" data-msg="Olá! Gostaria de um orçamento para HIGIENIZAÇÃO de ar-condicionado.">Pedir orçamento <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 2.4 17.5A2 2 0 0 0 4.1 20.5h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></g></svg></div>
+        <h3>Assistência Técnica</h3>
+        <p>Aparelho não gela, pinga, faz barulho ou não liga? Diagnóstico preciso e conserto com peças de qualidade.</p>
+        <a class="more wa-link" href="#" data-msg="Olá! Meu ar-condicionado está com problema e preciso de ASSISTÊNCIA TÉCNICA.">Chamar técnico <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></g></svg></div>
+        <h3>Laudos Técnicos</h3>
+        <p>Laudos e relatórios técnicos para empresas, condomínios e garantia, com avaliação completa dos equipamentos.</p>
+        <a class="more wa-link" href="#" data-msg="Olá! Gostaria de informações sobre LAUDOS TÉCNICOS.">Saiba mais <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.5L21 8H6"/></g></svg></div>
+        <h3>Vendas</h3>
+        <p>Ajudamos você a escolher o aparelho ideal (BTUs, modelo e marca) e já entregamos instalado e funcionando.</p>
+        <a class="more wa-link" href="#" data-msg="Olá! Tenho interesse em COMPRAR um ar-condicionado.">Ver opções <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PÚBLICO -->
+<section class="section audience">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Para quem atendemos</span>
+      <h2 class="title">Residências e empresas</h2>
+      <p class="lead">Do quarto do seu filho à sala de reuniões da sua empresa: soluções sob medida para cada ambiente.</p>
+    </div>
+    <div class="aud-grid">
+      <div class="aud res reveal">
+        <svg class="big-ic" viewBox="0 0 24 24"><path fill="#123170" d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3Z"/></svg>
+        <h3>🏠 Residencial</h3>
+        <p>Conforto e ar saudável para sua família, com atendimento cuidadoso e limpo.</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Casas e apartamentos</li>
+          <li><svg><use href="#i-check"/></svg>Instalação com acabamento caprichado</li>
+          <li><svg><use href="#i-check"/></svg>Higienização periódica</li>
+          <li><svg><use href="#i-check"/></svg>Orientação na compra do aparelho</li>
+        </ul>
+      </div>
+      <div class="aud emp reveal">
+        <svg class="big-ic" viewBox="0 0 24 24"><path fill="#fff" d="M3 21V5l8-3v19Zm10 0V8l8 3v10Z"/></svg>
+        <h3>🏢 Empresarial</h3>
+        <p>Ambientes climatizados para equipes produtivas e clientes satisfeitos.</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Escritórios, lojas, clínicas e restaurantes</li>
+          <li><svg><use href="#i-check"/></svg>Contratos de manutenção preventiva</li>
+          <li><svg><use href="#i-check"/></svg>Laudos técnicos</li>
+          <li><svg><use href="#i-check"/></svg>Atendimento emergencial</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARCAS -->
+<section class="brands">
+  <div class="container center reveal">
+    <span class="eyebrow">Marcas atendidas</span>
+    <h2 class="title">Trabalhamos com as principais marcas</h2>
+    <div class="brand-row">
+      <span class="brand-pill">TCL</span><span class="brand-pill">GREE</span><span class="brand-pill">DAIKIN</span>
+      <span class="brand-pill">CONSUL</span><span class="brand-pill">HITACHI</span><span class="brand-pill">SAMSUNG</span>
+      <span class="brand-pill">HISENSE</span><span class="brand-pill">MIDEA</span><span class="brand-pill">ELGIN</span><span class="brand-pill">LG</span>
+    </div>
+    <p class="note">Sua marca não está na lista? Fale com a gente, atendemos outras também.</p>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section about" id="sobre" style="background:var(--ice)">
+  <div class="container">
+    <div class="about-img reveal">
+      <div class="frame"><img src="assets/carro-gold.jpg" alt="Carro da Gold Ar Condicionado adesivado com os serviços e o telefone (62) 98534-6551"></div>
+      <div class="exp"><b>+15</b><span>anos de experiência</span></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Sobre a Gold</span>
+      <h2 class="title">Experiência que você sente no ar</h2>
+      <p class="lead">A Gold Ar Condicionado nasceu da experiência de mais de 15 anos de Uerlei Alves no ramo de refrigeração e climatização. Com técnico certificado, atendemos residências e empresas em Goiânia e na Região Metropolitana com honestidade, pontualidade e serviço bem feito.</p>
+      <ul class="checks">
+        <li><svg><use href="#i-check"/></svg>Técnico certificado em refrigeração</li>
+        <li><svg><use href="#i-check"/></svg>Mais de 15 anos de atividade</li>
+        <li><svg><use href="#i-check"/></svg>Orçamento sem compromisso</li>
+        <li><svg><use href="#i-check"/></svg>Atendimento de urgência</li>
+      </ul>
+      <div class="sign">
+        <div class="av">UA</div>
+        <div><b>Uerlei Alves</b><small>Responsável técnico · Gold Ar Condicionado</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="section steps">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Como funciona</span>
+      <h2 class="title">Simples, rápido e sem complicação</h2>
+    </div>
+    <div class="step-grid">
+      <div class="step reveal"><h3>Chame no WhatsApp</h3><p>Conte o que você precisa: instalação, limpeza, conserto ou compra de aparelho.</p></div>
+      <div class="step reveal"><h3>Receba seu orçamento</h3><p>Avaliamos o seu caso e enviamos um orçamento claro, sem surpresas.</p></div>
+      <div class="step reveal"><h3>Agendamos e resolvemos</h3><p>O técnico vai até você no dia combinado e deixa tudo funcionando.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ÁREA E HORÁRIOS -->
+<section class="section area" id="area">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Área de atendimento</span>
+      <h2 class="title">Goiânia e Região Metropolitana</h2>
+      <p class="lead">Vamos até você. Atendemos Goiânia e as cidades da região metropolitana. Consulte a disponibilidade para o seu bairro.</p>
+      <div class="cities">
+        <span class="main">Goiânia</span><span>Aparecida de Goiânia</span><span>Senador Canedo</span><span>Trindade</span>
+        <span>Goianira</span><span>Nerópolis</span><span>Hidrolândia</span><span>e região</span>
+      </div>
+    </div>
+    <div class="hours reveal">
+      <h3><svg><use href="#i-clock"/></svg>Horário de atendimento</h3>
+      <div class="hrow"><span>Segunda a sexta</span><span>8h às 18h</span></div>
+      <div class="hrow urg"><span>Fins de semana</span><span>Urgências</span></div>
+      <div class="hrow urg"><span>Feriados</span><span>Urgências</span></div>
+      <a class="btn btn-gold wa-link" href="#" data-msg="Olá! Preciso de um atendimento de URGÊNCIA no meu ar-condicionado."><svg><use href="#i-wa"/></svg>Chamar para urgência</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="duvidas">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2 class="title">Perguntas que mais recebemos</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details><summary>De quanto em quanto tempo devo limpar meu ar-condicionado?</summary><p>Em residências, o ideal é fazer a higienização completa a cada 6 meses e limpar os filtros com mais frequência. Em empresas e ambientes de uso intenso, a manutenção deve ser mais frequente, conforme plano de manutenção.</p></details>
+      <details><summary>Meu ar está pingando ou não gela. O que pode ser?</summary><p>Pode ser dreno entupido, filtro sujo, falta de gás ou problema elétrico. O ideal é não usar o aparelho forçado e chamar um técnico para um diagnóstico correto.</p></details>
+      <details><summary>Vocês atendem aos fins de semana?</summary><p>Sim! De segunda a sexta atendemos das 8h às 18h, e em fins de semana e feriados realizamos atendimentos de urgência. Chame no WhatsApp.</p></details>
+      <details><summary>Quantos BTUs eu preciso para o meu ambiente?</summary><p>Depende do tamanho do cômodo, da incidência de sol, do número de pessoas e de equipamentos. Mande as medidas pelo WhatsApp que indicamos a capacidade ideal.</p></details>
+      <details><summary>Vocês atendem empresas?</summary><p>Sim. Atendemos escritórios, comércios, clínicas e outros estabelecimentos com instalação, manutenção preventiva, assistência técnica e laudos técnicos.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section contact" id="contato">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Contato</span>
+      <h2 class="title">Peça seu orçamento agora</h2>
+      <p class="lead">Respondemos rápido pelo WhatsApp. Se preferir, preencha o formulário e a mensagem já vai pronta.</p>
+      <div class="c-list">
+        <a class="c-item wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de um orçamento."><span class="ic" style="background:var(--wa)"><svg><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><b>(62) 98534-6551</b></span></a>
+        <a class="c-item" href="tel:+5562985346551"><span class="ic" style="background:var(--navy)"><svg><use href="#i-phone"/></svg></span><span><small>Telefone</small><b>(62) 98534-6551</b></span></a>
+        <a class="c-item" href="https://www.instagram.com/gold.clima_/" target="_blank" rel="noopener"><span class="ic" style="background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)"><svg><use href="#i-ig"/></svg></span><span><small>Instagram</small><b>@gold.clima_</b></span></a>
+        <div class="c-item"><span class="ic" style="background:var(--sky)"><svg><use href="#i-pin"/></svg></span><span><small>Atendimento</small><b>Goiânia e Região Metropolitana</b></span></div>
+      </div>
+    </div>
+    <form id="orcamento" class="reveal" novalidate>
+      <h3>Solicite um orçamento</h3>
+      <p>Preencha e envie direto para o nosso WhatsApp.</p>
+      <div class="f-grid">
+        <div><label for="nome">Seu nome</label><input id="nome" name="nome" required placeholder="Ex.: Maria Souza"></div>
+        <div><label for="bairro">Bairro / Cidade</label><input id="bairro" name="bairro" placeholder="Ex.: Setor Bueno, Goiânia"></div>
+        <div><label for="servico">Serviço</label>
+          <select id="servico" name="servico">
+            <option>Instalação</option><option>Manutenção</option><option>Higienização</option>
+            <option>Assistência Técnica</option><option>Laudo Técnico</option><option>Compra de aparelho</option><option>Outro</option>
+          </select></div>
+        <div><label for="tipo">Local</label>
+          <select id="tipo" name="tipo"><option>Residência</option><option>Empresa</option></select></div>
+        <div class="full"><label for="msg">Detalhes (opcional)</label><textarea id="msg" name="msg" placeholder="Ex.: 2 aparelhos split 12.000 BTUs, um está pingando."></textarea></div>
+      </div>
+      <button class="btn btn-wa" type="submit"><svg><use href="#i-wa"/></svg>Enviar pelo WhatsApp</button>
+      <p class="hint">Você será direcionado ao WhatsApp com a mensagem pronta.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="f-cols">
+      <div>
+        <a href="#inicio" class="brand"><svg style="width:48px;height:48px"><use href="#emblem"/></svg><span class="brand-text"><span class="g">Gold</span><span class="a">Ar Condicionado</span></span></a>
+        <p class="about-f">Especialista em climatização. Mais de 15 anos cuidando do conforto de residências e empresas em Goiânia e região.</p>
+      </div>
+      <div><h4>Serviços</h4><ul><li><a href="#servicos">Instalação</a></li><li><a href="#servicos">Manutenção</a></li><li><a href="#servicos">Higienização</a></li><li><a href="#servicos">Assistência Técnica</a></li><li><a href="#servicos">Laudos Técnicos</a></li><li><a href="#servicos">Vendas</a></li></ul></div>
+      <div><h4>Horário</h4><ul><li>Seg a Sex: 8h às 18h</li><li>Fins de semana: urgências</li><li>Feriados: urgências</li></ul></div>
+      <div><h4>Contato</h4><ul><li><a class="wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de um orçamento.">WhatsApp: (62) 98534-6551</a></li><li><a href="https://www.instagram.com/gold.clima_/" target="_blank" rel="noopener">Instagram: @gold.clima_</a></li><li>Goiânia - GO</li></ul></div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="ano"></span> Gold Ar Condicionado. Todos os direitos reservados.</span>
+      <span>Especialista em Climatização · Goiânia - GO</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de um orçamento." aria-label="Falar no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+  const WA = '5562985346551';
+  const waUrl = m => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(m);
+  document.querySelectorAll('.wa-link').forEach(a => {
+    a.href = waUrl(a.dataset.msg || 'Olá! Vim pelo site.');
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+
+  document.getElementById('orcamento').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target, nome = f.nome.value.trim();
+    if (!nome) { f.nome.focus(); f.nome.style.borderColor = '#D9480F'; return; }
+    let m = `Olá! Meu nome é ${nome}.\nGostaria de um orçamento.\n\n• Serviço: ${f.servico.value}\n• Local: ${f.tipo.value}`;
+    if (f.bairro.value.trim()) m += `\n• Bairro/Cidade: ${f.bairro.value.trim()}`;
+    if (f.msg.value.trim()) m += `\n• Detalhes: ${f.msg.value.trim()}`;
+    const url = waUrl(m); let w = null;
+    try { w = window.open(url, '_blank'); } catch (_) {}
+    let a = document.getElementById('wa-go');
+    if (!a) { a = document.createElement('a'); a.id = 'wa-go'; a.className = 'btn btn-gold'; a.target = '_blank'; a.rel = 'noopener'; a.style.cssText = 'width:100%;justify-content:center;margin-top:12px'; f.querySelector('.hint').before(a); }
+    a.href = url; a.textContent = w ? 'Abrir o WhatsApp novamente' : 'Mensagem pronta: toque para abrir o WhatsApp';
+  });
+
+  const burger = document.getElementById('burger'), menu = document.getElementById('menu');
+  burger.addEventListener('click', () => { const o = menu.classList.toggle('open'); burger.setAttribute('aria-expanded', o); });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.remove('open'); burger.setAttribute('aria-expanded', false); }));
+
+  document.getElementById('ano').textContent = new Date().getFullYear();
+
+  const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
