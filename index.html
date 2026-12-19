@@ -173,7 +173,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdro
 .hrow{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed #dbe6f3;font-weight:600}
 .hrow:last-of-type{border-bottom:0}
 .hrow span:last-child{color:var(--navy);font-weight:800}
-.hrow.urg span:last-child{color:#D9480F}
+.hrow.off span:last-child{color:var(--muted)}
 .hours .btn{width:100%;justify-content:center;margin-top:18px}
 
 /* faq */
@@ -318,7 +318,7 @@ footer .about-f{margin-top:14px;max-width:300px}
 
 <div class="topbar">
   <div class="container">
-    <span><svg width="14" height="14"><use href="#i-clock"/></svg> Seg a Sáb, 8h às 18h · <b>Urgências aos domingos e feriados</b></span>
+    <span><svg width="14" height="14"><use href="#i-clock"/></svg> Atendimento de segunda a sábado · <b>8h às 18h</b></span>
     <span class="tb-ig"><svg width="14" height="14"><use href="#i-pin"/></svg> Goiânia e Região Metropolitana</span>
   </div>
 </div>
@@ -366,7 +366,7 @@ footer .about-f{margin-top:14px;max-width:300px}
       <div class="badges">
         <div class="badge"><span class="num">+15</span><small>anos de<br>experiência</small></div>
         <div class="badge"><span class="num">+10</span><small>marcas<br>atendidas</small></div>
-        <div class="badge"><span class="num">7</span><small>dias por semana<br>para urgências</small></div>
+        <div class="badge"><span class="num">6</span><small>dias por semana<br>de atendimento</small></div>
       </div>
     </div>
     <div class="hero-art reveal">
@@ -383,7 +383,7 @@ footer .about-f{margin-top:14px;max-width:300px}
           <li><svg><use href="#i-check"/></svg>Laudos Técnicos</li>
           <li><svg><use href="#i-check"/></svg>Vendas</li>
         </ul>
-        <span class="float-chip chip-2">⚡ Urgência domingos e feriados</span>
+        <span class="float-chip chip-2">📍 Sede em Senador Canedo</span>
       </div>
     </div>
   </div>
@@ -393,7 +393,7 @@ footer .about-f{margin-top:14px;max-width:300px}
 <section class="strip" aria-label="Diferenciais">
   <div class="container">
     <div class="strip-item"><div class="ic"><svg><use href="#i-check"/></svg></div><div><h3>Técnico certificado</h3><p>Certificação em refrigeração e serviço feito dentro das normas.</p></div></div>
-    <div class="strip-item"><div class="ic"><svg><use href="#i-clock"/></svg></div><div><h3>Urgências 7 dias</h3><p>Seg a sáb das 8h às 18h e urgências aos domingos e feriados.</p></div></div>
+    <div class="strip-item"><div class="ic"><svg><use href="#i-clock"/></svg></div><div><h3>Seg a sáb, 8h às 18h</h3><p>Atendimento de segunda a sábado, em horário comercial.</p></div></div>
     <div class="strip-item"><div class="ic"><svg><use href="#i-snow"/></svg></div><div><h3>Todas as marcas</h3><p>Split, janela, piso-teto, cassete e muito mais.</p></div></div>
     <div class="strip-item"><div class="ic"><svg><use href="#i-pin"/></svg></div><div><h3>Vamos até você</h3><p>Goiânia, Aparecida, Senador Canedo, Trindade e região.</p></div></div>
   </div>
@@ -476,7 +476,7 @@ footer .about-f{margin-top:14px;max-width:300px}
           <li><svg><use href="#i-check"/></svg>Escritórios, lojas, clínicas e restaurantes</li>
           <li><svg><use href="#i-check"/></svg>Contratos de manutenção preventiva</li>
           <li><svg><use href="#i-check"/></svg>Laudos técnicos</li>
-          <li><svg><use href="#i-check"/></svg>Atendimento emergencial</li>
+          <li><svg><use href="#i-check"/></svg>Atendimento também aos sábados</li>
         </ul>
       </div>
     </div>
@@ -512,7 +512,7 @@ footer .about-f{margin-top:14px;max-width:300px}
         <li><svg><use href="#i-check"/></svg>Técnico certificado em refrigeração</li>
         <li><svg><use href="#i-check"/></svg>Mais de 15 anos de atividade</li>
         <li><svg><use href="#i-check"/></svg>Orçamento sem compromisso</li>
-        <li><svg><use href="#i-check"/></svg>Atendimento de urgência</li>
+        <li><svg><use href="#i-check"/></svg>Atendimento de segunda a sábado</li>
       </ul>
       <div class="sign">
         <div class="av">UA</div>
@@ -552,9 +552,8 @@ footer .about-f{margin-top:14px;max-width:300px}
     <div class="hours reveal">
       <h3><svg><use href="#i-clock"/></svg>Horário de atendimento</h3>
       <div class="hrow"><span>Segunda a sábado</span><span>8h às 18h</span></div>
-      <div class="hrow urg"><span>Domingos</span><span>Urgências</span></div>
-      <div class="hrow urg"><span>Feriados</span><span>Urgências</span></div>
-      <a class="btn btn-gold wa-link" href="#" data-msg="Olá! Preciso de um atendimento de URGÊNCIA no meu ar-condicionado."><svg><use href="#i-wa"/></svg>Chamar para urgência</a>
+      <div class="hrow off"><span>Domingos e feriados</span><span>Fechado</span></div>
+      <a class="btn btn-gold wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de agendar um atendimento."><svg><use href="#i-wa"/></svg>Agendar pelo WhatsApp</a>
     </div>
   </div>
 </section>
@@ -569,7 +568,7 @@ footer .about-f{margin-top:14px;max-width:300px}
     <div class="faq-list reveal">
       <details><summary>De quanto em quanto tempo devo limpar meu ar-condicionado?</summary><p>Em residências, o ideal é fazer a higienização completa a cada 6 meses e limpar os filtros com mais frequência. Em empresas e ambientes de uso intenso, a manutenção deve ser mais frequente, conforme plano de manutenção.</p></details>
       <details><summary>Meu ar está pingando ou não gela. O que pode ser?</summary><p>Pode ser dreno entupido, filtro sujo, falta de gás ou problema elétrico. O ideal é não usar o aparelho forçado e chamar um técnico para um diagnóstico correto.</p></details>
-      <details><summary>Vocês atendem aos sábados e domingos?</summary><p>Sim! De segunda a sábado atendemos das 8h às 18h, e aos domingos e feriados realizamos atendimentos de urgência. Chame no WhatsApp.</p></details>
+      <details><summary>Vocês atendem aos sábados?</summary><p>Sim! Atendemos de segunda a sábado, das 8h às 18h. Aos domingos e feriados não há atendimento, mas você pode deixar sua mensagem no WhatsApp.</p></details>
       <details><summary>Quantos BTUs eu preciso para o meu ambiente?</summary><p>Depende do tamanho do cômodo, da incidência de sol, do número de pessoas e de equipamentos. Mande as medidas pelo WhatsApp que indicamos a capacidade ideal.</p></details>
       <details><summary>Vocês atendem empresas?</summary><p>Sim. Atendemos escritórios, comércios, clínicas e outros estabelecimentos com instalação, manutenção preventiva, assistência técnica e laudos técnicos.</p></details>
     </div>
@@ -621,7 +620,7 @@ footer .about-f{margin-top:14px;max-width:300px}
         <p class="about-f">Especialista em climatização. Mais de 15 anos cuidando do conforto de residências e empresas em Goiânia e região.</p>
       </div>
       <div><h4>Serviços</h4><ul><li><a href="#servicos">Instalação</a></li><li><a href="#servicos">Manutenção</a></li><li><a href="#servicos">Higienização</a></li><li><a href="#servicos">Assistência Técnica</a></li><li><a href="#servicos">Laudos Técnicos</a></li><li><a href="#servicos">Vendas</a></li></ul></div>
-      <div><h4>Horário</h4><ul><li>Seg a Sáb: 8h às 18h</li><li>Domingos: urgências</li><li>Feriados: urgências</li></ul></div>
+      <div><h4>Horário</h4><ul><li>Seg a Sáb: 8h às 18h</li><li>Domingos e feriados: fechado</li></ul></div>
       <div><h4>Contato</h4><ul><li><a class="wa-link" href="#" data-msg="Olá! Vim pelo site e gostaria de um orçamento.">WhatsApp: (62) 98534-6551</a></li><li><a href="https://www.instagram.com/gold.clima_/" target="_blank" rel="noopener">Instagram: @gold.clima_</a></li><li><a href="mailto:goldrefrigeracao23@gmail.com">goldrefrigeracao23@gmail.com</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Santa+Cruz+Qd+7AB+Lt+21B+Jardim+Todos+os+Santos+III+Senador+Canedo+GO" target="_blank" rel="noopener">Rua Santa Cruz, Qd. 7AB, Lt. 21B, Jardim Todos os Santos III, Senador Canedo - GO</a></li></ul></div>
     </div>
     <div class="f-bottom">
