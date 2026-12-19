@@ -260,6 +260,27 @@ footer .about-f{margin-top:14px;max-width:300px}
 @media (max-width:640px){#cookie-bar{flex-direction:column;align-items:stretch;right:16px;bottom:92px}#cookie-bar div button{flex:1}}
 .f-legal a,.f-legal button{color:inherit;background:none;border:0;font:inherit;cursor:pointer;text-decoration:underline}
 
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px;grid-auto-flow:dense}
+.gal figure{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:1;background:#dfe9f5}
+.gal figure.w{grid-column:span 2;aspect-ratio:auto;min-height:180px}
+.gal figure.w button{position:absolute;inset:0}
+.gal button{display:block;width:100%;height:100%;border:0;padding:0;cursor:zoom-in;background:none}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gal figure.contain{background:#fff}.gal figure.contain img{object-fit:contain;padding:16px}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;color:#fff;font-weight:700;font-size:.88rem;line-height:1.35;background:linear-gradient(transparent,rgba(11,31,77,.85));pointer-events:none}
+.gal figure.contain figcaption{color:var(--navy);background:none}
+.gal-cta{text-align:center;margin-top:30px}
+#lb{border:0;padding:0;background:transparent;max-width:min(94vw,1000px);max-height:92vh;margin:auto}
+#lb::backdrop{background:rgba(5,15,40,.88)}
+#lb img{max-width:100%;max-height:82vh;border-radius:14px;display:block;margin:0 auto}
+#lb p{color:#fff;text-align:center;font-weight:600;margin-top:10px}
+#lb .x{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:1.6rem;cursor:pointer}
+.sign .av{overflow:hidden;padding:0;border:3px solid var(--gold)}
+.sign .av img{width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gal figure.w,.gal figure:last-child{grid-column:span 2;aspect-ratio:2/1.2}.gal figcaption{font-size:.78rem;padding:22px 10px 8px}}
+
 /* reveal */
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
@@ -370,6 +391,7 @@ footer .about-f{margin-top:14px;max-width:300px}
       <a href="#servicos">Serviços</a>
       <a href="#precos">Preços</a>
       <a href="#sobre">Sobre</a>
+      <a href="#trabalhos">Trabalhos</a>
       <a href="#area">Atendimento</a>
       <a href="#duvidas">Dúvidas</a>
       <a href="#contato">Contato</a>
@@ -499,14 +521,14 @@ footer .about-f{margin-top:14px;max-width:300px}
         <span class="pill">Condensadora inclusa</span>
         <h3>Higienização completa</h3>
         <p style="color:var(--muted)">Limpeza com bolsão, sem sujeira na sua casa.</p>
-        <div class="val"><small>R$</small>200,00</div>
+        <div class="val"><small>R$</small>200,00 <small style="font-size:1rem;top:0;vertical-align:baseline;color:var(--muted)">por aparelho</small></div>
         <ul>
           <li><svg><use href="#i-check"/></svg>Limpeza da evaporadora com bolsão coletor</li>
           <li><svg><use href="#i-check"/></svg>Lavagem da condensadora (unidade externa) inclusa</li>
           <li><svg><use href="#i-check"/></svg>Elimina fungos, bactérias e mau cheiro</li>
           <li><svg><use href="#i-check"/></svg>Ar mais limpo e menor consumo de energia</li>
         </ul>
-        <a class="btn btn-wa wa-link" href="#" data-msg="Olá! Vi no site a HIGIENIZAÇÃO COMPLETA por R$ 200,00 e gostaria de agendar."><svg><use href="#i-wa"/></svg>Agendar higienização</a>
+        <a class="btn btn-wa wa-link" href="#" data-msg="Olá! Vi no site a HIGIENIZAÇÃO COMPLETA por R$ 200,00 por aparelho e gostaria de agendar."><svg><use href="#i-wa"/></svg>Agendar higienização</a>
       </article>
       <article class="price hl reveal">
         <span class="pill">Garantia de 12 meses</span>
@@ -580,7 +602,7 @@ footer .about-f{margin-top:14px;max-width:300px}
 <section class="section about" id="sobre" style="background:var(--ice)">
   <div class="container">
     <div class="about-img reveal">
-      <div class="frame" style="padding:28px 18px 44px"><img src="assets/veiculo-gold.jpg" alt="Veículo de atendimento da Gold Ar Condicionado adesivado com o logo, os serviços e o telefone (62) 98534-6551"></div>
+      <div class="frame"><img src="assets/fotos/uerlei-caricatura.jpg" alt="Caricatura de Uerlei Alves com a camisa da Gold Ar Condicionado, ferramentas e o veículo da empresa"></div>
       <div class="exp"><b>+15</b><span>anos de experiência</span></div>
     </div>
     <div class="reveal">
@@ -594,11 +616,39 @@ footer .about-f{margin-top:14px;max-width:300px}
         <li><svg><use href="#i-check"/></svg>Atendimento de segunda a sábado</li>
       </ul>
       <div class="sign">
-        <div class="av">UA</div>
+        <div class="av"><img src="assets/fotos/uerlei-avatar.jpg" alt=""></div>
         <div><b>Uerlei Alves</b><small>Responsável técnico · Credenciado ao CFT – 1ª Região</small></div>
       </div>
     </div>
   </div>
+</section>
+
+<!-- GALERIA -->
+<section class="section" id="trabalhos">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Nossos trabalhos</span>
+      <h2 class="title">Serviço feito com equipamento profissional</h2>
+      <p class="lead">Fotos reais de instalações e manutenções feitas pela Gold. Toque numa foto para ampliar.</p>
+    </div>
+    <div class="gal reveal">
+      <figure class="w contain"><button type="button" data-src="assets/veiculo-gold.jpg" aria-label="Ampliar: Nosso veículo de atendimento"><img src="assets/veiculo-gold.jpg" alt="Nosso veículo de atendimento" loading="lazy"></button><figcaption>Nosso veículo de atendimento</figcaption></figure>
+      <figure class=""><button type="button" data-src="assets/fotos/split-hisense-sala.jpg" aria-label="Ampliar: Split Hisense instalado na sala"><img src="assets/fotos/split-hisense-sala.jpg" alt="Split Hisense instalado na sala" loading="lazy"></button><figcaption>Split Hisense instalado na sala</figcaption></figure>
+      <figure class=""><button type="button" data-src="assets/fotos/condensadora-trane.jpg" aria-label="Ampliar: Condensadora Trane em apartamento"><img src="assets/fotos/condensadora-trane.jpg" alt="Condensadora Trane em apartamento" loading="lazy"></button><figcaption>Condensadora Trane em apartamento</figcaption></figure>
+      <figure class="w"><button type="button" data-src="assets/fotos/cassete-trane.jpg" aria-label="Ampliar: Ar-condicionado cassete Trane embutido no teto"><img src="assets/fotos/cassete-trane.jpg" alt="Ar-condicionado cassete Trane embutido no teto" loading="lazy"></button><figcaption>Ar-condicionado cassete Trane embutido no teto</figcaption></figure>
+      <figure class=""><button type="button" data-src="assets/fotos/condensadoras-samsung.jpg" aria-label="Ampliar: Condensadoras Samsung instaladas"><img src="assets/fotos/condensadoras-samsung.jpg" alt="Condensadoras Samsung instaladas" loading="lazy"></button><figcaption>Condensadoras Samsung instaladas</figcaption></figure>
+      <figure class=""><button type="button" data-src="assets/fotos/equipe-telhado-lg.jpg" aria-label="Ampliar: Instalação de um LG no telhado"><img src="assets/fotos/equipe-telhado-lg.jpg" alt="Instalação de um LG no telhado" loading="lazy"></button><figcaption>Instalação de um LG no telhado</figcaption></figure>
+      <figure class=""><button type="button" data-src="assets/fotos/vacuo-tcl.jpg" aria-label="Ampliar: Vácuo na instalação de um split TCL"><img src="assets/fotos/vacuo-tcl.jpg" alt="Vácuo na instalação de um split TCL" loading="lazy"></button><figcaption>Vácuo na instalação de um split TCL</figcaption></figure>
+      <figure class=""><button type="button" data-src="assets/fotos/vacuo-apartamento.jpg" aria-label="Ampliar: Vácuo com manifold em apartamento"><img src="assets/fotos/vacuo-apartamento.jpg" alt="Vácuo com manifold em apartamento" loading="lazy"></button><figcaption>Vácuo com manifold em apartamento</figcaption></figure>
+      <figure class=""><button type="button" data-src="assets/fotos/medicao-temperatura.jpg" aria-label="Ampliar: Medição de temperatura na condensadora"><img src="assets/fotos/medicao-temperatura.jpg" alt="Medição de temperatura na condensadora" loading="lazy"></button><figcaption>Medição de temperatura na condensadora</figcaption></figure>
+      <figure class=""><button type="button" data-src="assets/fotos/carga-gas-r410a.jpg" aria-label="Ampliar: Carga de gás R-410A pesada na balança"><img src="assets/fotos/carga-gas-r410a.jpg" alt="Carga de gás R-410A pesada na balança" loading="lazy"></button><figcaption>Carga de gás R-410A pesada na balança</figcaption></figure>
+      <figure class=""><button type="button" data-src="assets/fotos/carga-gas-r32.jpg" aria-label="Ampliar: Carga de gás R-32 com balança digital"><img src="assets/fotos/carga-gas-r32.jpg" alt="Carga de gás R-32 com balança digital" loading="lazy"></button><figcaption>Carga de gás R-32 com balança digital</figcaption></figure>
+      <figure class=""><button type="button" data-src="assets/fotos/veiculo-equipado.jpg" aria-label="Ampliar: Veículo equipado e organizado para o serviço"><img src="assets/fotos/veiculo-equipado.jpg" alt="Veículo equipado e organizado para o serviço" loading="lazy"></button><figcaption>Veículo equipado e organizado para o serviço</figcaption></figure>
+      <figure class=""><button type="button" data-src="assets/fotos/estoque-hisense.jpg" aria-label="Ampliar: Aparelhos Hisense novos para venda"><img src="assets/fotos/estoque-hisense.jpg" alt="Aparelhos Hisense novos para venda" loading="lazy"></button><figcaption>Aparelhos Hisense novos para venda</figcaption></figure>
+    </div>
+    <div class="gal-cta"><a class="btn btn-ghost" href="https://www.instagram.com/gold.clima_/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>Veja mais no Instagram</a></div>
+  </div>
+  <dialog id="lb" aria-label="Foto ampliada"><button type="button" class="x" aria-label="Fechar">×</button><img alt=""><p></p></dialog>
 </section>
 
 <!-- COMO FUNCIONA -->
@@ -648,7 +698,7 @@ footer .about-f{margin-top:14px;max-width:300px}
       <details><summary>De quanto em quanto tempo devo limpar meu ar-condicionado?</summary><p>Em residências, o ideal é fazer a higienização completa a cada 6 meses e limpar os filtros com mais frequência. Em empresas e ambientes de uso intenso, a manutenção deve ser mais frequente, conforme plano de manutenção.</p></details>
       <details><summary>Meu ar está pingando ou não gela. O que pode ser?</summary><p>Pode ser dreno entupido, filtro sujo, falta de gás ou problema elétrico. O ideal é não usar o aparelho forçado e chamar um técnico para um diagnóstico correto.</p></details>
       <details><summary>Vocês atendem aos sábados?</summary><p>Sim! Atendemos de segunda a sábado, das 8h às 18h. Aos domingos e feriados não há atendimento, mas você pode deixar sua mensagem no WhatsApp.</p></details>
-      <details><summary>Quanto custa a limpeza e a instalação?</summary><p>A higienização completa com bolsão sai por R$ 200,00, já com a lavagem da condensadora. A instalação padrão residencial em térreo, com até 2 metros de tubulação de gás, sai a partir de R$ 650,00, com garantia de 12 meses. O ponto elétrico é combinado à parte.</p></details>
+      <details><summary>Quanto custa a limpeza e a instalação?</summary><p>A higienização completa com bolsão sai por R$ 200,00 por aparelho, já com a lavagem da condensadora. A instalação padrão residencial em térreo, com até 2 metros de tubulação de gás, sai a partir de R$ 650,00, com garantia de 12 meses. O ponto elétrico é combinado à parte.</p></details>
       <details><summary>Quantos BTUs eu preciso para o meu ambiente?</summary><p>Depende do tamanho do cômodo, da incidência de sol, do número de pessoas e de equipamentos. Mande as medidas pelo WhatsApp que indicamos a capacidade ideal.</p></details>
       <details><summary>Vocês atendem empresas?</summary><p>Sim. Atendemos escritórios, comércios, clínicas e outros estabelecimentos com instalação, manutenção preventiva, assistência técnica e laudos técnicos.</p></details>
     </div>
@@ -738,6 +788,15 @@ footer .about-f{margin-top:14px;max-width:300px}
   const burger = document.getElementById('burger'), menu = document.getElementById('menu');
   burger.addEventListener('click', () => { const o = menu.classList.toggle('open'); burger.setAttribute('aria-expanded', o); });
   menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.remove('open'); burger.setAttribute('aria-expanded', false); }));
+
+  const lb = document.getElementById('lb');
+  document.querySelectorAll('.gal button').forEach(b => b.addEventListener('click', () => {
+    const img = b.querySelector('img');
+    lb.querySelector('img').src = b.dataset.src; lb.querySelector('img').alt = img.alt;
+    lb.querySelector('p').textContent = img.alt;
+    if (lb.showModal) lb.showModal();
+  }));
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('x')) lb.close(); });
 
   document.getElementById('ano').textContent = new Date().getFullYear();
 
