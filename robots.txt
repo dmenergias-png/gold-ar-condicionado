@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dmenergias-png.github.io/gold-ar-condicionado/sitemap.xml

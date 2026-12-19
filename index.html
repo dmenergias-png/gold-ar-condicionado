@@ -8,7 +8,14 @@
 <meta name="description" content="Gold Ar Condicionado: instalação, manutenção, higienização, assistência técnica, laudos técnicos e venda de ar-condicionado em Goiânia e Região Metropolitana. Mais de 15 anos de experiência. (62) 98534-6551.">
 <meta property="og:title" content="Gold Ar Condicionado | Especialista em Climatização">
 <meta property="og:description" content="Instalação, manutenção e higienização de ar-condicionado em Goiânia e Região Metropolitana. Orçamento pelo WhatsApp.">
-<meta property="og:image" content="assets/arte-gold.jpg">
+<meta property="og:image" content="https://dmenergias-png.github.io/gold-ar-condicionado/assets/arte-gold.jpg">
+<meta property="og:url" content="https://dmenergias-png.github.io/gold-ar-condicionado/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Gold Ar Condicionado">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dmenergias-png.github.io/gold-ar-condicionado/">
+<script src="js/rastreamento.js" defer></script>
 <meta name="theme-color" content="#123170">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23123170'/%3E%3Cpath d='M58 10 34 56h16l-8 34 26-46H52l10-34z' fill='%23FFC72C'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -222,6 +229,16 @@ footer .about-f{margin-top:14px;max-width:300px}
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 26px rgba(37,211,102,.45);animation:pulse 2.4s infinite}
 .wa-float svg{width:34px;height:34px;color:#fff}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* aviso de cookies */
+#cookie-bar{position:fixed;left:16px;right:96px;bottom:16px;z-index:70;max-width:720px;background:var(--navy-2);color:#dbe6ff;border-radius:16px;padding:16px 18px;display:flex;gap:16px;align-items:center;box-shadow:0 16px 40px rgba(0,0,0,.3);font-size:.88rem}
+#cookie-bar p{flex:1}
+#cookie-bar a{color:var(--gold);text-decoration:underline}
+#cookie-bar div{display:flex;gap:8px;flex:none}
+#cookie-bar button{font:inherit;font-weight:700;border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff}
+#cookie-bar .ck-ok{background:var(--gold);border-color:var(--gold);color:var(--navy-2)}
+@media (max-width:640px){#cookie-bar{flex-direction:column;align-items:stretch;right:16px;bottom:92px}#cookie-bar div button{flex:1}}
+.f-legal a,.f-legal button{color:inherit;background:none;border:0;font:inherit;cursor:pointer;text-decoration:underline}
 
 /* reveal */
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
@@ -625,7 +642,7 @@ footer .about-f{margin-top:14px;max-width:300px}
     </div>
     <div class="f-bottom">
       <span>© <span id="ano"></span> Gold Ar Condicionado. Todos os direitos reservados. · CNPJ 51.195.629/0001-75</span>
-      <span>Especialista em Climatização · Senador Canedo - GO</span>
+      <span class="f-legal"><a href="privacidade.html">Política de Privacidade</a> · <button type="button" onclick="window.goldCookies&&goldCookies()">Cookies</button></span>
     </div>
   </div>
 </footer>
@@ -647,6 +664,7 @@ footer .about-f{margin-top:14px;max-width:300px}
     let m = `Olá! Meu nome é ${nome}.\nGostaria de um orçamento.\n\n• Serviço: ${f.servico.value}\n• Local: ${f.tipo.value}`;
     if (f.bairro.value.trim()) m += `\n• Bairro/Cidade: ${f.bairro.value.trim()}`;
     if (f.msg.value.trim()) m += `\n• Detalhes: ${f.msg.value.trim()}`;
+    window.goldEvento && goldEvento('formulario', { servico: f.servico.value, local: f.tipo.value });
     const url = waUrl(m); let w = null;
     try { w = window.open(url, '_blank'); } catch (_) {}
     let a = document.getElementById('wa-go');
