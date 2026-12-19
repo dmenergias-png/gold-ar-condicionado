@@ -122,6 +122,26 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdro
 .card p{color:var(--muted);font-size:.95rem}
 .card a.more{display:inline-flex;gap:6px;align-items:center;margin-top:14px;font-weight:700;font-size:.9rem;color:var(--blue)}
 
+/* preços */
+.prices{background:linear-gradient(180deg,#fff 0%,var(--ice) 100%)}
+.price-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin:46px auto 0;max-width:960px}
+.price{background:#fff;border-radius:24px;padding:34px 30px;box-shadow:var(--shadow);display:flex;flex-direction:column;border:2px solid transparent}
+.price.hl{border-color:var(--gold)}
+.price .pill{align-self:flex-start;background:var(--ice);color:var(--blue);font-weight:700;font-size:.78rem;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.price.hl .pill{background:var(--gold);color:var(--navy-2)}
+.price h3{color:var(--navy);font-size:1.35rem;font-weight:800;margin-bottom:6px}
+.price .from{color:var(--muted);font-weight:600;font-size:.9rem;margin-top:10px}
+.price .val{color:var(--navy-2);font-weight:800;font-size:clamp(2.4rem,5vw,3rem);line-height:1;margin:2px 0 18px}
+.price .val small{font-size:1.1rem;vertical-align:top;margin-right:4px;position:relative;top:.35em}
+.price ul{list-style:none;display:grid;gap:10px;margin-bottom:22px;flex:1}
+.price li{display:flex;gap:10px;align-items:flex-start;font-weight:600;color:var(--ink)}
+.price li svg{width:20px;height:20px;flex:none;color:var(--wa);margin-top:2px}
+.price li.obs{color:var(--muted);font-weight:500;font-size:.92rem}
+.price li.obs svg{color:var(--muted)}
+.price .btn{justify-content:center}
+.prices .note{text-align:center;color:var(--muted);font-size:.88rem;margin-top:22px}
+@media (max-width:760px){.price-grid{grid-template-columns:1fr}}
+
 /* audience */
 .audience{background:var(--ice)}
 .aud-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:44px}
@@ -348,6 +368,7 @@ footer .about-f{margin-top:14px;max-width:300px}
     </a>
     <nav class="menu" id="menu">
       <a href="#servicos">Serviços</a>
+      <a href="#precos">Preços</a>
       <a href="#sobre">Sobre</a>
       <a href="#area">Atendimento</a>
       <a href="#duvidas">Dúvidas</a>
@@ -428,7 +449,7 @@ footer .about-f{margin-top:14px;max-width:300px}
       <article class="card reveal">
         <div class="ic"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="9" rx="2"/><path d="M5 10h14M7 17v3M12 16v4M17 17v3"/></g></svg></div>
         <h3>Instalação</h3>
-        <p>Instalação completa de split, janela, piso-teto e cassete, com tubulação, dreno e elétrica dimensionados para o seu ambiente.</p>
+        <p>Instalação de split, janela, piso-teto e cassete, com tubulação e dreno feitos do jeito certo. Garantia de 12 meses na instalação.</p>
         <a class="more wa-link" href="#" data-msg="Olá! Gostaria de um orçamento para INSTALAÇÃO de ar-condicionado.">Pedir orçamento <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
       </article>
       <article class="card reveal">
@@ -440,7 +461,7 @@ footer .about-f{margin-top:14px;max-width:300px}
       <article class="card reveal">
         <div class="ic"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></g></svg></div>
         <h3>Higienização</h3>
-        <p>Limpeza profunda de filtros, serpentina e bandeja, eliminando fungos, bactérias e mau cheiro. Mais saúde para quem respira esse ar.</p>
+        <p>Limpeza completa com bolsão coletor, sem sujeira no ambiente, e lavagem da condensadora inclusa. Elimina fungos, bactérias e mau cheiro.</p>
         <a class="more wa-link" href="#" data-msg="Olá! Gostaria de um orçamento para HIGIENIZAÇÃO de ar-condicionado.">Pedir orçamento <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
       </article>
       <article class="card reveal">
@@ -462,6 +483,47 @@ footer .about-f{margin-top:14px;max-width:300px}
         <a class="more wa-link" href="#" data-msg="Olá! Tenho interesse em COMPRAR um ar-condicionado.">Ver opções <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- PREÇOS -->
+<section class="section prices" id="precos">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Preços</span>
+      <h2 class="title">Preço justo e sem surpresa</h2>
+      <p class="lead">Valores claros para os serviços mais procurados. Para outros serviços, peça um orçamento pelo WhatsApp.</p>
+    </div>
+    <div class="price-grid">
+      <article class="price reveal">
+        <span class="pill">Condensadora inclusa</span>
+        <h3>Higienização completa</h3>
+        <p style="color:var(--muted)">Limpeza com bolsão, sem sujeira na sua casa.</p>
+        <div class="val"><small>R$</small>200,00</div>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Limpeza da evaporadora com bolsão coletor</li>
+          <li><svg><use href="#i-check"/></svg>Lavagem da condensadora (unidade externa) inclusa</li>
+          <li><svg><use href="#i-check"/></svg>Elimina fungos, bactérias e mau cheiro</li>
+          <li><svg><use href="#i-check"/></svg>Ar mais limpo e menor consumo de energia</li>
+        </ul>
+        <a class="btn btn-wa wa-link" href="#" data-msg="Olá! Vi no site a HIGIENIZAÇÃO COMPLETA por R$ 200,00 e gostaria de agendar."><svg><use href="#i-wa"/></svg>Agendar higienização</a>
+      </article>
+      <article class="price hl reveal">
+        <span class="pill">Garantia de 12 meses</span>
+        <h3>Instalação residencial</h3>
+        <p style="color:var(--muted)">Instalação padrão em residência térrea.</p>
+        <p class="from">a partir de</p>
+        <div class="val" style="margin-top:0"><small>R$</small>650,00</div>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Instalação padrão residencial em térreo</li>
+          <li><svg><use href="#i-check"/></svg>Até 2 metros de tubulação de gás</li>
+          <li><svg><use href="#i-check"/></svg>Garantia de 12 meses na instalação</li>
+          <li class="obs"><svg><use href="#i-check"/></svg>Ponto elétrico a combinar</li>
+        </ul>
+        <a class="btn btn-gold wa-link" href="#" data-msg="Olá! Vi no site a INSTALAÇÃO RESIDENCIAL a partir de R$ 650,00 e gostaria de um orçamento."><svg><use href="#i-wa"/></svg>Orçar instalação</a>
+      </article>
+    </div>
+    <p class="note reveal">Valores para Goiânia e Região Metropolitana. Instalações fora do padrão (andares altos, tubulação maior ou acesso difícil) são orçadas no local.</p>
   </div>
 </section>
 
@@ -528,7 +590,7 @@ footer .about-f{margin-top:14px;max-width:300px}
       <ul class="checks">
         <li><svg><use href="#i-check"/></svg>Técnico certificado em refrigeração</li>
         <li><svg><use href="#i-check"/></svg>Mais de 15 anos de atividade</li>
-        <li><svg><use href="#i-check"/></svg>Orçamento sem compromisso</li>
+        <li><svg><use href="#i-check"/></svg>Garantia de 12 meses na instalação</li>
         <li><svg><use href="#i-check"/></svg>Atendimento de segunda a sábado</li>
       </ul>
       <div class="sign">
@@ -586,6 +648,7 @@ footer .about-f{margin-top:14px;max-width:300px}
       <details><summary>De quanto em quanto tempo devo limpar meu ar-condicionado?</summary><p>Em residências, o ideal é fazer a higienização completa a cada 6 meses e limpar os filtros com mais frequência. Em empresas e ambientes de uso intenso, a manutenção deve ser mais frequente, conforme plano de manutenção.</p></details>
       <details><summary>Meu ar está pingando ou não gela. O que pode ser?</summary><p>Pode ser dreno entupido, filtro sujo, falta de gás ou problema elétrico. O ideal é não usar o aparelho forçado e chamar um técnico para um diagnóstico correto.</p></details>
       <details><summary>Vocês atendem aos sábados?</summary><p>Sim! Atendemos de segunda a sábado, das 8h às 18h. Aos domingos e feriados não há atendimento, mas você pode deixar sua mensagem no WhatsApp.</p></details>
+      <details><summary>Quanto custa a limpeza e a instalação?</summary><p>A higienização completa com bolsão sai por R$ 200,00, já com a lavagem da condensadora. A instalação padrão residencial em térreo, com até 2 metros de tubulação de gás, sai a partir de R$ 650,00, com garantia de 12 meses. O ponto elétrico é combinado à parte.</p></details>
       <details><summary>Quantos BTUs eu preciso para o meu ambiente?</summary><p>Depende do tamanho do cômodo, da incidência de sol, do número de pessoas e de equipamentos. Mande as medidas pelo WhatsApp que indicamos a capacidade ideal.</p></details>
       <details><summary>Vocês atendem empresas?</summary><p>Sim. Atendemos escritórios, comércios, clínicas e outros estabelecimentos com instalação, manutenção preventiva, assistência técnica e laudos técnicos.</p></details>
     </div>
